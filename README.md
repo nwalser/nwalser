@@ -7,5 +7,5 @@ I am currently pursuing an **Electrical Engineering** masters-degree at the Zuri
 ## 🛠 Technologies & Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=rider,ts,html,css,svelte,nextjs,docker,raspberrypi,terraform,vscode,py,matlab,dotnet" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=claudeai" alt="Technologies" />
 </p>
