@@ -1,6 +1,7 @@
 # Hi there 👋, I'm Nathaniel Walser
 
-I'm a fullstack developer based in Switzerland. I am currently pursuing an **Electrical Engineering** masters-degree at the Zurich University of Applied Sciences.
+I'm a fullstack developer based in Switzerland. 
+I am currently pursuing an **Electrical Engineering** masters-degree at the Zurich University of Applied Sciences.
 
 ## 🛠 Technologies & Skills 😞
 
